@@ -1,0 +1,2 @@
+my list = ["Jai", "Shree", "Ram", "Hare", "Krishna", "11", "10,1", "Vedant"]
+print()
